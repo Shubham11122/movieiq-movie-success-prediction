@@ -874,7 +874,7 @@ outcome.
    zero/negative values (`data_cleaning.ipynb`).
 2. **Engineer** — `success`, `profit`, and `roi` derived from budget and revenue.
 3. **Explore** — distributions and correlations reviewed (`eda.ipynb`).
-4. **Train** — a Random Forest (200 trees) fit on five features (`train_model.py`).
+4. **Train** — a Random Forest (300 trees) fit on five features (`train_model.py`).
 5. **Serve** — this Streamlit app loads the saved model for live scoring.
 """
         )
